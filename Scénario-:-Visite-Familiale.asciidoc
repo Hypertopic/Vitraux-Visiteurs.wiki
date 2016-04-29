@@ -2,7 +2,7 @@ Un week-end, François cherche à emmener sa femme et ses deux enfants Léa (10 
 François télécharge l’application sur son smartphone et tablette pour les enfants. 
 Le père de famille choisi sur l'application, un parcours à thème sur son smartphone en choisissant en fonction des lieux à visiter et la durée qu’il veut y consacrer à savoir 4h. L’application calcul l’itinéraire optimal et débute la visite. (Le parcours est calculé en fonction des temps de visite moyen de chaque église).
 https://github.com/Hypertopic/Vitraux-Visiteurs/issues/6[Suivre un parcours thématique pour découvrir les vitraux]
-suivre[https://cloud.githubusercontent.com/assets/17550678/14913460/856e2ff2-0e03-11e6-8baa-9947c03d35b6.jpg]
+
 image::https://cloud.githubusercontent.com/assets/17550678/14913547/17fb9800-0e04-11e6-8e19-924b7f0d27aa.jpg[suivre2]
 
 Le père de famille décide de partager sur Facebook le parcours qu'il va effectuer afin de tenir informé ses amis du déroulement de son séjour à Troyes. 
