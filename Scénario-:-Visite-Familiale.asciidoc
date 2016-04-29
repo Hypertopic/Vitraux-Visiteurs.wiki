@@ -9,6 +9,7 @@ https://github.com/Hypertopic/Vitraux-Visiteurs/issues/14[Partager un parcours a
 François décide de faire collaborer ses enfants et endosse le rôle de maître de jeu. La première étape consiste a se rendre à la première église qu’ils doivent visiter.
 Les enfants, nourris au glucose, s’y donnent à coeur joie et suivent les instructions de la carte grâce à la géolocalisation. L’application les notifie qu’ils sont arrivés devant la première église.
 https://github.com/Hypertopic/Vitraux-Visiteurs/issues/6[Suivre un parcours thématique pour découvrir les vitraux]
+
 Luc & Léa doivent retrouver des vitraux dans l’église à l’aide d’une photo. Tous les moyens sont bon, et quand ils le trouve, ils scannent le QRCode en dessous pour obtenir des points.
 https://github.com/Hypertopic/Vitraux-Visiteurs/issues/13[En savoir plus sur un vitrail qui se trouve devant moi]
 
