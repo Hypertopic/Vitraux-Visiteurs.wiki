@@ -1,7 +1,6 @@
 Un week-end, François cherche à emmener sa femme et ses deux enfants Léa (10 ans) et Luc (8 ans) à la découverte de la ville de Troyes. Après plusieurs minutes de recherche sur internet sur ce qu’ils peuvent bien faire, il découvre sur le site internet de la ville, un lien vers une application qui propose des parcours personnalisés pour découvrir ses vitraux.
 François télécharge l’application sur son smartphone et tablette pour les enfants. 
 Le père de famille choisi sur l'application, un parcours à thème sur son smartphone en choisissant en fonction des lieux à visiter et la durée qu’il veut y consacrer à savoir 4h. L’application calcul l’itinéraire optimal et débute la visite. (Le parcours est calculé en fonction des temps de visite moyen de chaque église).
-
 https://github.com/Hypertopic/Vitraux-Visiteurs/issues/6[Suivre un parcours thématique pour découvrir les vitraux]
 
 Le père de famille décide de partager sur Facebook le parcours qu'il va effectuer afin de tenir informé ses amis du déroulement de son séjour à Troyes. 
