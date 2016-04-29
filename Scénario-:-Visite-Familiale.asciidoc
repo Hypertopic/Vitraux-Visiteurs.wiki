@@ -19,15 +19,20 @@ https://github.com/Hypertopic/Vitraux-Visiteurs/issues/6[Suivre un parcours thé
 
 Luc & Léa doivent retrouver des vitraux dans l’église à l’aide d’une photo. Tous les moyens sont bon, et quand ils le trouve, ils scannent le QRCode en dessous pour obtenir des points.
 https://github.com/Hypertopic/Vitraux-Visiteurs/issues/13[En savoir plus sur un vitrail qui se trouve devant moi]
+
 image::https://cloud.githubusercontent.com/assets/17781614/14913464/8afaa39c-0e03-11e6-8dc7-fa5f14b41125.jpg[vitraux]
+
 image::https://cloud.githubusercontent.com/assets/17781614/14913439/636fd32e-0e03-11e6-9ed9-5c68429d72fa.jpg[scan]
+
 image::https://cloud.githubusercontent.com/assets/17781614/14913379/ea52dfcc-0e02-11e6-90eb-a40e4c621c54.jpg[info vitrail]
 
 A chaque fois qu'ils trouvent un vitrail, l'application leur donne un badge en récompense.
 https://github.com/Hypertopic/Vitraux-Visiteurs/issues/21[Collecter les badges à chaque vitrail contemplé]
+
 image::https://cloud.githubusercontent.com/assets/17781614/14913406/22d82500-0e03-11e6-8513-dd84841d1d55.jpg[badge]
 
 A la fin de ces 4h, la famille est très contente, ils viennent d’accomplir leur parcours même s’ils sont fatigués de l’après-midi.
 Le parcours est terminée ! Le père de famille partage sur Facebook le résultat de son parcours, notamment le nombre de badges qu'il a obtenu.
 https://github.com/Hypertopic/Vitraux-Visiteurs/issues/22[Partager les détails d'un parcours suivi avec mes amis]
+
 image::https://cloud.githubusercontent.com/assets/17550678/14913505/d2e46c9c-0e03-11e6-9b57-5b7ec78b7266.jpg[partage]
