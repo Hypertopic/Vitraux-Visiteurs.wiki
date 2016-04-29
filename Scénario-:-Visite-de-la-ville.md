@@ -3,7 +3,7 @@ Bien décidés à découvrir chaque recoin de la ville durant leur week-end, ils
 Chacun télécharge alors l’application sur son smartphone, et contenant les différents vitraux sur Moise. L’utilisateur indique son point de départ et son point d’arriver.
 Le parcours Moise s’affiche alors sur le smartphone. Une carte indique le placements des différentes étapes ainsi que l’itinéraire pour toutes les visiter. De plus, un barre de progression permet d’informer les utilisateurs sur la progression dans le parcours.
 
-Arrivés à l’église Saint-Nizier, l’application leur propose un jeu en duel, le premier qui découvre tous les vitraux du lieu et réponds au Quizz est gagnant.
+Arrivés à l’église Saint-Nizier, l’application leur propose un jeu en duel, le premier qui du lieu et réponds au Quizz est gagnant.
 Lucie gagne et décide de partager son résultat et [activité ](https://github.com/Hypertopic/Vitraux-Visiteurs/issues/22)sur Facebook avec ses amis et famille.
 Benoit, se sentant humilié, demande sa revanche et perd encore une fois lors de leur visite de l’église Saint-Rémi. 
 Entre chaque lieu comportant des vitraux, l’appli les invite à visiter d’autres lieux connus dans Troyes.
