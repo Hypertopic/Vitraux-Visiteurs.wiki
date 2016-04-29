@@ -6,8 +6,8 @@ L’application l’invite à obtenir plus d’information pour chaque vitrail e
 
 Luc, de nature curieuse, décide de [scanner les différents vitraux](https://github.com/Hypertopic/Vitraux-Visiteurs/issues/13) et découvre un nouveau monde !
 
-Un des vitraux de la Cathédrale avait attisé sa curiosité : “Le Pressoir Mystique”, il décide alors de scanner le QRCode en dessous et a accès à une photo haute définition, à des informations sur l’artiste, sa signification et son histoire. Bien décidé à en parler, il rédige un avis et [partage la page du vitrail](https://github.com/Hypertopic/Vitraux-Visiteurs/issues/14) ainsi qu’un selfie devant son oeuvre préférée sur les réseaux sociaux.
+Un des vitraux de la Cathédrale avait attisé sa curiosité : “Le Pressoir Mystique”, il décide alors de scanner le QRCode en dessous et a accès à une photo haute définition, à des informations sur l’artiste, sa signification et son histoire.
 L’application lui propose alors de découvrir les autres vitraux dans la même thématique que son vitrail préféré et ainsi continuer son histoire !
 “Wow !” - dit-il.
 
-Il choisit alors un parcours pour continuer l’histoire. Après un temps indéterminé, il fini le parcours et réponds à un Quizz pour valider ses acquis. Il [débloque alors un badge](https://github.com/Hypertopic/Vitraux-Visiteurs/issues/21) et un bon d’achat à utiliser chez un marchand local. Il achète finalement 1kg de pommes à moitié prix.
+Il choisit alors un parcours pour continuer l’histoire. Après un temps indéterminé, il fini le parcours et réponds à un Quizz pour valider ses acquis. Il [débloque alors un badge](https://github.com/Hypertopic/Vitraux-Visiteurs/issues/21) et un bon d’achat à utiliser chez un marchand local. Très heureux de son après-midi, il est bien décidé à en parler, [il rédige un avis sur le parcours qu'il vient d'achever](https://github.com/Hypertopic/Vitraux-Visiteurs/issues/14) et poste un selfie avec son oeuvre préférée de la journée sur les réseaux sociaux.
