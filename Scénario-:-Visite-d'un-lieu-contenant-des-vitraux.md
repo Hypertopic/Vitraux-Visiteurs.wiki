@@ -4,9 +4,9 @@ A l’entrée, il remarque une affiche qui l’intéresse tout particulièrement
 Après avoir installé l’application, il la lance et recherche Saint Pierre Saint Paul pour comprendre l’histoire de la Cathédrale et ses vitraux.
 L’application l’invite à obtenir plus d’information pour chaque vitrail en scannant les différents QRCodes disposés sous les oeuvres.
 
-Luc, de nature curieuse, décide de [scanner les différents vitraux](https://github.com/Hypertopic/Vitraux-Visiteurs/issues/13) et découvre un nouveau monde !
+Luc, de nature curieuse, décide de scanner les différents vitraux et découvre un nouveau monde !
 
-Un des vitraux de la Cathédrale avait attisé sa curiosité : “Le Pressoir Mystique”, il décide alors de scanner le QRCode en dessous et a accès à une photo haute définition, à des informations sur l’artiste, sa signification et son histoire.
+Un des vitraux de la Cathédrale avait attisé sa curiosité : “Le Pressoir Mystique”, il décide alors de [scanner le QR Code](https://github.com/Hypertopic/Vitraux-Visiteurs/issues/13) en dessous et a accès à une photo haute définition, à des informations sur l’artiste, sa signification et son histoire.
 L’application lui propose alors de découvrir les autres vitraux dans la même thématique que son vitrail préféré et ainsi continuer son histoire !
 “Wow !” - dit-il.
 
