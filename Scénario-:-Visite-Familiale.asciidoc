@@ -32,7 +32,7 @@ https://github.com/Hypertopic/Vitraux-Visiteurs/issues/21[Collecter les badges �
 image::https://cloud.githubusercontent.com/assets/17781614/14913406/22d82500-0e03-11e6-8513-dd84841d1d55.jpg[badge]
 
 A la fin de ces 4h30, la famille est très contente, ils viennent d’accomplir leur parcours même s’ils sont fatigués de l’après-midi.
-Le parcours est terminée ! Le père de famille émet un avis sur le parcours Moïse et partage sur Facebook le résultat de son parcours, notamment le nombre de badges qu'il a obtenu.
+Le parcours est terminée ! Le père de famille émet un avis sur le thème Moïse et partage sur Facebook le résultat, notamment le nombre de badges qu'il a obtenu et le nombre de lieux qu'il a visité.
 https://github.com/Hypertopic/Vitraux-Visiteurs/issues/22[Partager les détails d'un parcours suivi avec mes amis]
 
 image::https://cloud.githubusercontent.com/assets/17550678/14913505/d2e46c9c-0e03-11e6-9b57-5b7ec78b7266.jpg[partage]
