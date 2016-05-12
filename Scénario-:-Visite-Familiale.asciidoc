@@ -1,6 +1,6 @@
 Un week-end, François cherche à emmener sa femme et ses deux enfants Léa (10 ans) et Luc (8 ans) à la découverte de la ville de Troyes. Après plusieurs minutes de recherche sur internet sur ce qu’ils peuvent bien faire, il découvre sur le site internet de la ville, un lien vers une application qui propose des parcours personnalisés pour découvrir ses vitraux.
 François télécharge l’application sur son smartphone et tablette pour les enfants. 
-Le père de famille choisi sur l'application, un parcours à thème sur son smartphone en choisissant en fonction des lieux à visiter et la durée qu’il veut y consacrer à savoir 4h. L’application calcul l’itinéraire optimal et débute la visite. (Le parcours est calculé en fonction des temps de visite moyen de chaque église).
+Le père de famille choisi sur l'application un parcours à thème d'une durée de 4h30 sur Moïse. L'application lui donne le détail sur le parcours (Description, avis, ...). François clique sur démarrer et se rends au point de départ. (Le temps de parcours est calculé en fonction des temps de visite moyen de chaque église).
 https://github.com/Hypertopic/Vitraux-Visiteurs/issues/6[Suivre un parcours thématique pour découvrir les vitraux]
 
 image::https://cloud.githubusercontent.com/assets/17550678/14913460/856e2ff2-0e03-11e6-8baa-9947c03d35b6.jpg[suivre]
@@ -10,14 +10,14 @@ image::https://cloud.githubusercontent.com/assets/17550678/14913547/17fb9800-0e0
 Le père de famille décide de partager sur Facebook le parcours qu'il va effectuer afin de tenir informé ses amis du déroulement de son séjour à Troyes. 
 https://github.com/Hypertopic/Vitraux-Visiteurs/issues/14[Partager un parcours avec mes amis]
 
-François décide de faire collaborer ses enfants et endosse le rôle de maître de jeu. La première étape consiste a se rendre à la première église qu’ils doivent visiter.
+François décide de faire collaborer ses enfants et endosse le rôle de maître de jeu. La première étape consiste a se rendre à la première église qu’ils doivent visiter : l'église Saint Nizier.
 
 image::https://cloud.githubusercontent.com/assets/17550678/14913573/5160b6d4-0e04-11e6-991e-f0a3f2d09dde.jpg[itineraire]
 
-Les enfants, nourris au glucose, s’y donnent à coeur joie et suivent les instructions de la carte grâce à la géolocalisation. L’application les notifie qu’ils sont arrivés devant la première église.
+Les enfants s’y donnent à coeur joie et suivent les instructions de la carte grâce à la géolocalisation. L’application les notifie qu’ils sont arrivés devant l'église Saint Nizier.
 https://github.com/Hypertopic/Vitraux-Visiteurs/issues/6[Suivre un parcours thématique pour découvrir les vitraux]
 
-Luc & Léa doivent retrouver des vitraux dans l’église à l’aide d’une photo. Tous les moyens sont bon, et quand ils le trouve, ils scannent le QRCode en dessous pour obtenir des points.
+Luc & Léa doivent retrouver des vitraux dans l’église à l’aide d’une photo et du titre. Tous les moyens sont bon, et quand ils le trouve, ils scannent le QRCode en dessous pour obtenir un badge et en savoir plus sur le vitrail en question.
 https://github.com/Hypertopic/Vitraux-Visiteurs/issues/13[En savoir plus sur un vitrail qui se trouve devant moi]
 
 image::https://cloud.githubusercontent.com/assets/17781614/14913464/8afaa39c-0e03-11e6-8dc7-fa5f14b41125.jpg[vitraux]
@@ -31,8 +31,8 @@ https://github.com/Hypertopic/Vitraux-Visiteurs/issues/21[Collecter les badges �
 
 image::https://cloud.githubusercontent.com/assets/17781614/14913406/22d82500-0e03-11e6-8513-dd84841d1d55.jpg[badge]
 
-A la fin de ces 4h, la famille est très contente, ils viennent d’accomplir leur parcours même s’ils sont fatigués de l’après-midi.
-Le parcours est terminée ! Le père de famille partage sur Facebook le résultat de son parcours, notamment le nombre de badges qu'il a obtenu.
+A la fin de ces 4h30, la famille est très contente, ils viennent d’accomplir leur parcours même s’ils sont fatigués de l’après-midi.
+Le parcours est terminée ! Le père de famille émet un avis sur le parcours Moïse et partage sur Facebook le résultat de son parcours, notamment le nombre de badges qu'il a obtenu.
 https://github.com/Hypertopic/Vitraux-Visiteurs/issues/22[Partager les détails d'un parcours suivi avec mes amis]
 
 image::https://cloud.githubusercontent.com/assets/17550678/14913505/d2e46c9c-0e03-11e6-9b57-5b7ec78b7266.jpg[partage]
