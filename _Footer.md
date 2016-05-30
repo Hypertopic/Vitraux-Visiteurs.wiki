@@ -1,1 +1,1 @@
-Copyright © Tous droits réservés
+`Copyright © Tous droits réservés`
