@@ -1,4 +1,4 @@
-**WIKI**
+### **WIKI**
 
 * [Home](https://github.com/Hypertopic/Vitraux-Visiteurs/wiki)
 
