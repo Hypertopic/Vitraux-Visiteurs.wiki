@@ -1,5 +1,5 @@
 
-l'application propose des parcours thématiques pour la visite des vitraux de Troyes afin de valoriser le patrimoine culturel. L'application s’adresse à tous les publics : passionnés de patrimoine et visiteurs d’un jour, visiteurs individuels ou familles, français et étrangers.
+L'application propose des parcours thématiques pour la visite des vitraux de Troyes afin de valoriser le patrimoine culturel. L'application s’adresse à tous les publics : passionnés de patrimoine, visiteurs d’un jour, visiteurs individuels ou familles, français et étrangers.
 
 L’application présente, en plus du parcours de visite, un plan de localisation, des parcours thématiques, des badges à gagner à partager sur les réseaux sociaux
 
