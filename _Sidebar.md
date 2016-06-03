@@ -9,7 +9,7 @@
 * [Partager un parcours avec mes amis](https://github.com/Hypertopic/Vitraux-Visiteurs/wiki/Manuel---Partager-un-parcours-avec-mes-amis)
 * [Suivre un parcours thématique pour découvrir les vitraux et dire ce que j'en pense](https://github.com/Hypertopic/Vitraux-Visiteurs/wiki/Suivre-un-parcours-thématique-pour-découvrir-les-vitraux-et-dire-ce-que-j'en-pense)
 * [Collecter les badges à chaque vitrail contemplé]
-(https://github.com/Hypertopic/Vitraux-Visiteurs/issues/21)
+(https://github.com/Hypertopic/Vitraux-Visiteurs/wiki/Collecter-les-badges-%C3%A0-chaque-vitrail-contempl%C3%A9)
 
 **SCENARIOS**
 
