@@ -5,6 +5,7 @@ L'application permet d'accéder à la description du vitrail de maniére rapide 
 ![https://cloud.githubusercontent.com/assets/17781614/14913464/8afaa39c-0e03-11e6-8dc7-fa5f14b41125.jpg](https://cloud.githubusercontent.com/assets/17781614/14913464/8afaa39c-0e03-11e6-8dc7-fa5f14b41125.jpg)
 # 2. Scanner le vitrail avec votre téléphone
 Une fois la fenétre de lecture est ouverte, l'utilisateur doit viser le QR code et afficher la description du vitrail.Veillez à positionner votre smarthphone pas loin du QR code.
+![https://cloud.githubusercontent.com/assets/17781614/14913439/636fd32e-0e03-11e6-9ed9-5c68429d72fa.jpg](https://cloud.githubusercontent.com/assets/17781614/14913439/636fd32e-0e03-11e6-9ed9-5c68429d72fa.jpg)
 # 3. Accéder à la description du vitrail 
 L'utilisateur accéde à une desciption détaillée du votrail. Le contenu de la desciption est adapté à la catégorie de l'utilisateur. 
 # 4. Partager le vitrail sur les réseaux sociaux (Optionnel)
