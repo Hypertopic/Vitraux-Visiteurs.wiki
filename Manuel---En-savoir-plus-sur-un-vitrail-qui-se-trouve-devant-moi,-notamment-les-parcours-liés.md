@@ -8,6 +8,6 @@ L'utilisateur accéde à une desciption détaillée du votrail. Le contenu de la
 # 4. Partager le vitrail sur les réseaux sociaux (Optionnel)
 L'utilisateur peut partager le vitrail sur les réseaux sociaux, en cliquant sur le réseau social 
 # 5. Choisir un autre parcours relatif à votre thématique (Optionnel)
-      L'utilisateur peut choisir un autre parcour relatif à la thématique.
+L'utilisateur peut choisir un autre parcour relatif à la thématique.
 
 
