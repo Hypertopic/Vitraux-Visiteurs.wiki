@@ -6,9 +6,9 @@ Notre application permet d'accéder à la description d'un vitrail , grâce au s
    Veillez à positionner votre smarthphone pas loin du QR code.
 # 3. Accéder à la description du vitrail 
      L'utilisateur accéde à une desciption détaillée du votrail. Le contenu de la desciption est adapté à la catégorie de l'utilisateur. 
-  ## 3.1 Partager le vitrail sur les réseaux sociaux (Optionnel)
+# 4. Partager le vitrail sur les réseaux sociaux (Optionnel)
        L'utilisateur peut partager le vitrail sur les réseaux sociaux, en cliquant sur le réseau social 
- ##  3.2 Choisir un autre parcours relatif à votre thématique (Optionnel)
+# 5. Choisir un autre parcours relatif à votre thématique (Optionnel)
       L'utilisateur peut choisir un autre parcour relatif à la thématique.
 
 
