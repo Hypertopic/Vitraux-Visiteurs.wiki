@@ -1,0 +1,2 @@
+Les améliorations apportées  à l’application permettent de profiter au mieux des données disponibles ce qui permet vraiment de considérer l’utilisation de l’application au public. Bien sûr il y a toujours d’autres améliorations à considérées et ce travail n’est jamais réellement fini car de nombreux facteurs sont à prendre en compte. La future équipe de développement devra donc prendre en considération les problématiques citées précédemment et le travail de différents développeurs afin d’améliorer au mieux cette application. 
+
