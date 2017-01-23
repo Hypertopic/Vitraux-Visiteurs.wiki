@@ -18,7 +18,7 @@
 * [Visite familiale](https://github.com/Hypertopic/Vitraux-Visiteurs/wiki/Sc%C3%A9nario-:-Visite-Familiale)
 
 **AMELIORATIONS DE L'APPLICATION**
-*[Introduction]()
-*[Présentation de l'application]()
-*[Spécifications des améliorations]()
-*[Conclusion]()
+* [Introduction]()
+* [Présentation de l'application]()
+* [Spécifications des améliorations]()
+* [Conclusion]()
