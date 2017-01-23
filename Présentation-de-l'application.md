@@ -19,7 +19,7 @@ Afin de mieux comprendre comment fonctionne l'application, il est important de s
 Tous ces concepts font parties du protocole [Hypertopic](http://hypertopic.org/) dont les spécifications sont présentes  à cette [adresse](https://github.com/Hypertopic/Protocol).
 
 
- ## **Fonctionalités**
+## **Fonctionalités**
 
 L'application est une application web utilisable dans n'importe quel navigateur mais dont l'utilisation principale reste pour des smartphones.
 
