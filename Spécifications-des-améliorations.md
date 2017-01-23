@@ -114,28 +114,28 @@ Voici les différents résultats obtenus grâce à l'optimisation de l'applicati
 
 Résultats pour la page Tour
 
-|Sans Optimisation (3 requêtes)| Avec Optimisation (5 requêtes)
+*|Sans Optimisation (3 requêtes)| Avec Optimisation (5 requêtes)
 -----|------|---------|------------
 Sans cache|2000| 1500
 Avec Cache|1000| 800
 
 Résultats pour la page Map
 
-|Sans Optimisation (4 requêtes)| Avec Optimisation (7 requêtes)
+ *|Sans Optimisation (4 requêtes)| Avec Optimisation (7 requêtes)
 -----|------|---------|------------
 Sans cache|3500|3000
 Avec Cache|650|750
 
 Résultats pour la page Explore (prends en compte le chargement des images)
 
-|Sans Optimisation (2 requêtes)| Avec Optimisation (7 requêtes)
+*|Sans Optimisation (2 requêtes)| Avec Optimisation (7 requêtes)
 -----|------|---------|------------
 Sans cache|1300|2100
 Avec Cache|1000|1300
 
 Résultats pour la page Description (prend en compte le chargement de l'image)
 
-|Sans Optimisation (1 requêtes)| Avec Optimisation (4 requêtes)
+*|Sans Optimisation (1 requêtes)| Avec Optimisation (4 requêtes)
 -----|------|---------|------------
 Sans cache|3300|2800
 Avec Cache|1000|1200
@@ -145,28 +145,28 @@ Avec Cache|1000|1200
 
 Résultats pour la page Tour
 
-|Sans Optimisation (3 requêtes)| Avec Optimisation (5 requêtes)
+*|Sans Optimisation (3 requêtes)| Avec Optimisation (5 requêtes)
 -----|------|---------|------------
 Sans cache|21000| 20000
 Avec Cache|800| 800
 
 Résultats pour la page Map
 
-|Sans Optimisation (4 requêtes)| Avec Optimisation (7 requêtes)
+*|Sans Optimisation (4 requêtes)| Avec Optimisation (7 requêtes)
 -----|------|---------|------------
 Sans cache|41000|45000
 Avec Cache|1000|900
 
 Résultats pour la page Explore (prends en compte le chargement des images)
 
-|Sans Optimisation (2 requêtes)| Avec Optimisation (7 requêtes)
+*|Sans Optimisation (2 requêtes)| Avec Optimisation (7 requêtes)
 -----|------|---------|------------
 Sans cache|20000|28000
 Avec Cache|7000|11000
 
 Résultats pour la page Description (prend en compte le chargement de l'image)
 
-|Sans Optimisation (1 requêtes)| Avec Optimisation (4 requêtes)
+*|Sans Optimisation (1 requêtes)| Avec Optimisation (4 requêtes)
 -----|------|---------|------------
 Sans cache|36000|25000
 Avec Cache|6000|11000
@@ -175,28 +175,28 @@ Avec Cache|6000|11000
 ##### **Réseau 3G (Bonne connexion)**
 Résultats pour la page Tour
 
-|Sans Optimisation (3 requêtes)| Avec Optimisation (5 requêtes)
+*|Sans Optimisation (3 requêtes)| Avec Optimisation (5 requêtes)
 -----|------|---------|------------
 Sans cache|6000| 6400
 Avec Cache|600| 500
 
 Résultats pour la page Map
 
-|Sans Optimisation (4 requêtes)| Avec Optimisation (7 requêtes)
+*|Sans Optimisation (4 requêtes)| Avec Optimisation (7 requêtes)
 -----|------|---------|------------
 Sans cache|12000|27000
 Avec Cache|700|850
 
 Résultats pour la page Explore (prends en compte le chargement des images)
 
-|Sans Optimisation (2 requêtes)| Avec Optimisation (7 requêtes)
+*|Sans Optimisation (2 requêtes)| Avec Optimisation (7 requêtes)
 -----|------|---------|------------
 Sans cache|6000|8300
 Avec Cache|2300|3800
 
 Résultats pour la page Description (prend en compte le chargement de l'image)
 
-|Sans Optimisation (1 requêtes)| Avec Optimisation (4 requêtes)
+*|Sans Optimisation (1 requêtes)| Avec Optimisation (4 requêtes)
 -----|------|---------|------------
 Sans cache|11000|13000
 Avec Cache|2200|3600
@@ -206,28 +206,28 @@ Avec Cache|2200|3600
 
 Résultats pour la page Tour
 
-|Sans Optimisation (3 requêtes)| Avec Optimisation (5 requêtes)
+*|Sans Optimisation (3 requêtes)| Avec Optimisation (5 requêtes)
 -----|------|---------|------------
 Sans cache|2600| 2500
 Avec Cache|800| 400
 
 Résultats pour la page Map
 
-|Sans Optimisation (4 requêtes)| Avec Optimisation (7 requêtes)
+*|Sans Optimisation (4 requêtes)| Avec Optimisation (7 requêtes)
 -----|------|---------|------------
 Sans cache|5000|5400
 Avec Cache|1200|720
 
 Résultats pour la page Explore (prends en compte le chargement des images)
 
-|Sans Optimisation (2 requêtes)| Avec Optimisation (7 requêtes)
+*|Sans Optimisation (2 requêtes)| Avec Optimisation (7 requêtes)
 -----|------|---------|------------
 Sans cache|2200|2800
 Avec Cache|1200|1300
 
 Résultats pour la page Description (prend en compte le chargement de l'image)
 
-|Sans Optimisation (1 requêtes)| Avec Optimisation (4 requêtes)
+*|Sans Optimisation (1 requêtes)| Avec Optimisation (4 requêtes)
 -----|------|---------|------------
 Sans cache|4900|5400
 Avec Cache|1300|1700
