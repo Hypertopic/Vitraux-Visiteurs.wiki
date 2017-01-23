@@ -20,5 +20,5 @@
 **AMELIORATIONS DE L'APPLICATION**
 * [Introduction](https://github.com/Hypertopic/Vitraux-Visiteurs/wiki/Introduction)
 * [Présentation de l'application](https://github.com/Hypertopic/Vitraux-Visiteurs/wiki/Pr%C3%A9sentation-de-l'application)
-* [Spécifications des améliorations]()
+* [Spécifications des améliorations](https://github.com/Hypertopic/Vitraux-Visiteurs/wiki/Sp%C3%A9cifications-des-am%C3%A9liorations)
 * [Conclusion]()
