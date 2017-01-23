@@ -16,3 +16,9 @@
 * [Visite d'un lieu contenant des vitraux](https://github.com/Hypertopic/Vitraux-Visiteurs/wiki/Sc%C3%A9nario-:-Visite-d'un-lieu-contenant-des-vitraux)
 * [Visite de la ville](https://github.com/Hypertopic/Vitraux-Visiteurs/wiki/Sc%C3%A9nario-:-Visite-de-la-ville)
 * [Visite familiale](https://github.com/Hypertopic/Vitraux-Visiteurs/wiki/Sc%C3%A9nario-:-Visite-Familiale)
+
+**AMELIORATIONS DE L'APPLICATION**
+*[Introduction]()
+*[Présentation de l'application]()
+*[Spécifications des améliorations]()
+*[Conclusion]()
