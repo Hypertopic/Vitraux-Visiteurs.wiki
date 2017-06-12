@@ -10,7 +10,12 @@ Vous allez pouvoir consulter tous les vitraux en rapport avec le personnage Dani
 
 IMAGE!
 
-Pour cela, vous consultez les vitraux et choisissez en fonction de la localisation ou tout simplement des attributs du vitrail décrits. 
+Pour cela, vous consultez les vitraux et choisissez en fonction de plusieurs critères : 
+* Eglise hôte
+* Localisation de l'église
+* Techniques utilisées
+* Histoire ractonté
+
 Ajoutez ceux qui vous plaisent à votre parcours ! 
 
 IMAGE!
