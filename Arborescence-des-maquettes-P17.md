@@ -1,4 +1,4 @@
-![arborescencenavigationmaquettes](https://user-images.githubusercontent.com/3968618/27032967-73000b4a-4f77-11e7-8873-b4353be7588e.png)
+![arborescencenavigationmaquettes](https://user-images.githubusercontent.com/3968618/27033342-2e73633a-4f79-11e7-9c84-2a634bc83362.png)
 
 Voici l'arborescence finale de nos maquettes réalisées au cours du semestre P17. Les liens entre les maquettes sont fonctionnelles sur [mybalsamiq](https://utt.mybalsamiq.com/projects/if05-vitraux-visiteurs/grid).
 
