@@ -1,7 +1,8 @@
-#Contexte
+# Contexte
+
 Après avoir ajouté 3 vitraux à mon parcours, j’aimerais vérifier que tous sont bien présents dans mon parcours et le consulter avant de me lancer dans l’aventure ! 
 
-#Demonstration
+# Demonstration
  
 Vous prenez une petite pause, retournez sur l’écran d’accueil et accédez à votre parcours en allant dans la section "mon parcours" prévu à cet effet. 
 
