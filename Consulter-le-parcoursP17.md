@@ -13,3 +13,5 @@ Cette section vous présente les vitraux que vous avez ajouté sur une carte. Ch
 IMAGE!
 
 Une liste des vitraux inclus dans le parcours vous est proposée et pour chacun d’eux, il est possible à nouveau d’accéder  aux fiches descriptives des vitraux. 
+
+IMAGE!
