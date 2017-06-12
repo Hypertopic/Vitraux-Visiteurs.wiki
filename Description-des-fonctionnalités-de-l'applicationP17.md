@@ -9,5 +9,3 @@ Le parcours créé, l'utilisateur a accès à la liste des vitraux le composant.
 Même en cours de parcours, il est tout à fait possible d'ajouter de nouveaux vitraux à celui-ci pour prolonger l'expérience !
 
 Le parcours terminé, l'utilisateur peut valider son accomplissement et terminer celui-ci.
-
-
