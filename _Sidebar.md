@@ -22,3 +22,13 @@
 * [Présentation de l'application](https://github.com/Hypertopic/Vitraux-Visiteurs/wiki/Pr%C3%A9sentation-de-l'application)
 * [Spécifications des améliorations](https://github.com/Hypertopic/Vitraux-Visiteurs/wiki/Sp%C3%A9cifications-des-am%C3%A9liorations)
 * [Conclusion]()
+
+**REPRISE EN P17**
+* [Reprise de l'existant](https://github.com/Hypertopic/Vitraux-Visiteurs/wiki/Analyse-de-l'existant-P17)
+* [Entretien professeur](https://github.com/Hypertopic/Vitraux-Visiteurs/wiki/Entretien-Prof-P17)
+* [Entretien Expert vitraux](https://github.com/Hypertopic/Vitraux-Visiteurs/wiki/Entretien-Expert-Vitraux---P17)
+* [Arborescence des maquettes](https://github.com/Hypertopic/Vitraux-Visiteurs/wiki/Arborescence-des-maquettes-P17)
+* [Fonctionnalités](https://github.com/Hypertopic/Vitraux-Visiteurs/wiki/Description-des-fonctionnalit%C3%A9s-de-l'applicationP17)
+* [Ajout d'un vitrail à un parcours](https://github.com/Hypertopic/Vitraux-Visiteurs/wiki/Ajout-d'un-vitrail-%C3%A0-un-parcoursP17)
+* [Consulter le parcours](https://github.com/Hypertopic/Vitraux-Visiteurs/wiki/Consulter-le-parcoursP17)
+* [Liens importants](https://github.com/Hypertopic/Vitraux-Visiteurs/wiki/Liens-importants-P17)
